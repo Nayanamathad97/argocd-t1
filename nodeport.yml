@@ -23,9 +23,10 @@ kind: Service
 metadata:
   name: ip-app-service
 spec:
-  type: ClusterIP
+  type: NodePort
   selector:
     app: ip-app
   ports:
-    - port: 80
+    - nodePort: 30033
+      port: 80
       targetPort: 80
